@@ -1,0 +1,1 @@
+The build system required [CMake](https://cmake.org/) (version minimum 2.8).
